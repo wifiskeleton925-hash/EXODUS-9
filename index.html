@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>EXODUS-9 // 100,000 KM Expedition</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
+  body { background: #05070a; overflow: hidden; font-family: 'Courier New', monospace; color: #cde2f5; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hud {
+    position: fixed; top: 18px; left: 22px; pointer-events: none;
+    text-shadow: 0 0 8px rgba(0, 180, 255, 0.7); font-size: 13.5px; line-height: 1.5;
+  }
+  #prompt {
+    position: fixed; top: 54%; left: 50%; transform: translateX(-50%);
+    color: #00f0ff; font-weight: bold; font-size: 15px; pointer-events: none;
+    text-shadow: 0 0 8px #000;
+  }
+  #crosshair {
+    position: fixed; top: 50%; left: 50%; width: 7px; height: 7px;
+    border: 1.5px solid #00e5ff; border-radius: 50%;
+    transform: translate(-50%, -50%); pointer-events: none;
+  }
+</style>
+<script src="three.min.js"></script>
+<script src="audio.js"></script>
+<script src="materials.js"></script>
+<script src="expedition.js"></script>
+<script src="events.js"></script>
+<script src="cabin.js"></script>
+</head>
+<body>
+<div id="hud">
+  <b>EXODUS-9 // 100,000 KM EXPEDITION [v1.0]</b><br>
+  [МЫШЬ] Обзор | [ЛКМ] Кнопки | [W/S] Тяга | [H] Гудок | [Y] SOS | [F] Свет | [F5/F9] Сейв/Загрузка
+</div>
+<div id="prompt"></div>
+<div id="crosshair"></div>
+<script src="game.js"></script>
+</body>
+</html>
